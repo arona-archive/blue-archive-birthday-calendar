@@ -1,5 +1,4 @@
 # @sapphire-sh/utils:start
-.next
 build
 dist
 package-lock.json

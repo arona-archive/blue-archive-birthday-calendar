@@ -3,16 +3,13 @@ name: workflow-startup-failure-notify
 on:
   workflow_run:
     workflows:
-      - Build and Push Docker Image
-      - dependabot-review-request
-      - node-audit-fix
-      - node-shared-config-update
-      - node-ui-update
-      - node-utils-update
-      - node-verify
-      - Publish Desktop App
-      - Publish Userscript
-      - pull-request-rebase
+      - 'build'
+      - 'dependabot-review-request'
+      - 'node-audit-fix'
+      - 'node-shared-config-update'
+      - 'node-utils-update'
+      - 'node-verify'
+      - 'pull-request-rebase'
     types:
       - completed
 
