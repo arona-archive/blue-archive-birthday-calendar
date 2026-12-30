@@ -8,16 +8,12 @@ updates:
       dependencies:
         patterns:
           - '*'
-        exclude-patterns:
-          - '@sapphire-sh/utils'
-          - '@sapphire-sh/ui'
-    cooldown:
-      exclude:
-        - '@sapphire-sh/utils'
-        - '@sapphire-sh/ui'
     ignore:
       - dependency-name: '@sapphire-sh/utils'
       - dependency-name: '@sapphire-sh/ui'
+      - dependency-name: 'ts-loader'
+        update-types:
+          - 'version-update:semver-major'
     assignees:
       - 'sapphire-sh'
   - package-ecosystem: github-actions
